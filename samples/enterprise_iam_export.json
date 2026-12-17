@@ -1,0 +1,84 @@
+{
+  "accounts": [
+    {
+      "account_id": "ID-1001",
+      "username": "a.mercer@example.internal",
+      "department": "Security",
+      "account_type": "human",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-10T14:20:00Z",
+      "roles": ["security-analyst"],
+      "groups": ["sec-ops"]
+    },
+    {
+      "account_id": "ID-1002",
+      "username": "j.keller@example.internal",
+      "department": "Finance",
+      "account_type": "human",
+      "enabled": true,
+      "mfa_enabled": false,
+      "last_login": "2026-12-01T09:15:00Z",
+      "roles": ["Domain Admins", "finance-approver", "vendor-admin"],
+      "groups": ["finance-team"]
+    },
+    {
+      "account_id": "ID-1003",
+      "username": "r.chen@example.internal",
+      "department": "Operations",
+      "account_type": "human",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-06-15T11:00:00Z",
+      "roles": ["report-viewer"],
+      "groups": ["ops-read"],
+      "direct_permissions": ["db:export_csv"]
+    },
+    {
+      "account_id": "ID-1004",
+      "username": "svc-etl-sync@example.internal",
+      "department": "IT",
+      "account_type": "service",
+      "enabled": true,
+      "mfa_enabled": false,
+      "interactive_login": true,
+      "password_never_expires": true,
+      "last_login": "2026-12-16T03:00:00Z",
+      "roles": ["db-admin"],
+      "groups": ["svc-accounts"]
+    },
+    {
+      "account_id": "ID-1005",
+      "username": "v.patel.ext@example.internal",
+      "department": "Engineering",
+      "account_type": "contractor",
+      "enabled": true,
+      "mfa_enabled": true,
+      "expires_at": "2026-11-30T23:59:59Z",
+      "last_login": "2026-12-12T16:45:00Z",
+      "roles": ["prod-deployer", "audit-approver"],
+      "groups": ["release-eng"]
+    },
+    {
+      "account_id": "ID-1006",
+      "username": "legacy.intern@example.internal",
+      "department": "IT",
+      "account_type": "human",
+      "enabled": false,
+      "mfa_enabled": false,
+      "last_login": "2025-05-01T00:00:00Z",
+      "roles": ["helpdesk-tier1"]
+    },
+    {
+      "account_id": "ID-1007",
+      "username": "ops-breakglass@example.internal",
+      "department": "IT",
+      "account_type": "human",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-14T10:00:00Z",
+      "roles": ["*"],
+      "groups": ["it-admins"]
+    }
+  ]
+}

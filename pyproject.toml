@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iam-rbac-auditor"
+version = "0.1.0"
+description = "Defensive IAM, Active Directory & RBAC least-privilege posture auditor mapped to NIST 800-53 controls."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shadman Ahsan" }]
+dependencies = []
+
+[project.scripts]
+iam-rbac-auditor = "iam_rbac_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
